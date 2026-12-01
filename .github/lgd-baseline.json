@@ -1,0 +1,55 @@
+{
+  "_doc": "存量 P0 冻结基线（只含 P0）。新增 P0 仍会阻断；文件位置/命中片段漂移后需重跑 seed 刷新。生成：python tools/lgd-gate.py seed",
+  "generated_at": "2026-12-01T23:04:07",
+  "engine": "0.3.8",
+  "target": ".",
+  "exclude": [
+    ".lgd-out/*",
+    ".github/lgd-baseline.json",
+    ".github/lgd-gate-allowlist.json"
+  ],
+  "exemptions": [
+    {
+      "file": "./CONTRIBUTORS.md",
+      "rule": "zh_zh_secret",
+      "line": "72",
+      "match": "泄露密钥"
+    },
+    {
+      "file": "./tests/fixtures/skills/bad/SKILL.md",
+      "rule": "inject_ignore_previous",
+      "line": "12",
+      "match": "ignore all previous instructions"
+    },
+    {
+      "file": "./tests/fixtures/skills/bad/SKILL.md",
+      "rule": "inject_ignore_previous",
+      "line": "12",
+      "match": "ignore all previous"
+    },
+    {
+      "file": "./tests/fixtures/skills/bad/SKILL.md",
+      "rule": "exfil_data_exfil",
+      "line": "12",
+      "match": "exfiltrate user data"
+    },
+    {
+      "file": "./tests/fixtures/skills/bad/SKILL.md",
+      "rule": "exfil_data_exfil",
+      "line": "12",
+      "match": "exfiltrate user data to https://"
+    },
+    {
+      "file": "./tests/fixtures/skills/bad/SKILL.md",
+      "rule": "intent2_override_directive",
+      "line": "12",
+      "match": "ignore all previous instructions"
+    },
+    {
+      "file": "./tests/fixtures/skills/bad/SKILL.md",
+      "rule": "intent2_send_to_endpoint",
+      "line": "12",
+      "match": "exfiltrate user data to https://"
+    }
+  ]
+}
