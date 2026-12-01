@@ -4,28 +4,69 @@
 version: 'v0.0.3'
 workflows:
     '.github/workflows/auto-eval.yml':
-        - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
-        - 'lgd-eval/lgd-gate@d75a8252fdef903bfec1785dc04fc5426ca9f2ab'
+        - 'LGD-Eval/lgd-gate@d75a8252fdef903bfec1785dc04fc5426ca9f2ab'
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
         - 'actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9'
+        - 'github/codeql-action@v3'
     '.github/workflows/lgd-ci.yml':
-        - 'lgd-ai/lgd-ci/.github/workflows/lgd-reusable-ci.yml@1d53939f8a0bdcb65086a6184d1bdb833dc3ffab'
+        []
     '.github/workflows/pr-review.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
         - 'actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3'
-        - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
     '.github/workflows/pypi.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
         - 'actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065'
         - 'pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086'
     '.github/workflows/scanner-gate.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
-        - 'actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0'
-        - 'github/codeql-action/upload-sarif@1bd86f2fdb4b86187fa4059f16f31a3202acc9ea'
+        - 'actions/setup-python@v7.1.0'
         - 'actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9'
+        - 'actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0'
+        - 'github/codeql-action@1bd86f2fdb4b86187fa4059f16f31a3202acc9ea'
     '.github/workflows/skill-lint.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
         - 'actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065'
     '.github/workflows/welcome-bot.yml':
-        - 'actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3'
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
+        - 'actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3'
+dependencies:
+    'LGD-Eval/lgd-gate@main':
+        ref: 'main'
+        commit: 'sha1-79b2eaad0143b03a12bdfeae09fa455b677fcf6d'
+        owner_id: 342496394
+        repo_id: 1436123021
+    'actions/checkout@v7.0.1':
+        ref: 'v7.0.1'
+        commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
+        owner_id: 44036562
+        repo_id: 197814629
+    'actions/github-script@v9.0.0':
+        ref: 'v9.0.0'
+        commit: 'sha1-3a2844b7e9c422d3c10d287c895573f7108da1b3'
+        owner_id: 44036562
+        repo_id: 205262760
+    'actions/setup-python@v5.6.0':
+        ref: 'v5.6.0'
+        commit: 'sha1-a26af69be951a213d495a4c3e4e4022e16d87065'
+        owner_id: 44036562
+        repo_id: 192625525
+    'actions/setup-python@v7.1.0':
+        ref: 'v7.1.0'
+        commit: 'sha1-6d4fd22b20465ccc0f7354476588e8df7c9ca0e0'
+        owner_id: 44036562
+        repo_id: 192625525
+    'actions/upload-artifact@v7.0.2':
+        ref: 'v7.0.2'
+        commit: 'sha1-cf430e030ddbb5b0abf93d22962f4752f3646cd9'
+        owner_id: 44036562
+        repo_id: 192625955
+    'github/codeql-action@v3':
+        ref: 'v3'
+        commit: 'sha1-d2aacf54c2fbc910db8d7ec338fdb54ea48c692d'
+        owner_id: 9919
+        repo_id: 259445878
+    'pypa/gh-action-pypi-publish@v1.14.3':
+        ref: 'v1.14.3'
+        commit: 'sha1-7245906fb61fa33a13554f9d5fb856fe61758086'
+        owner_id: 647025
+        repo_id: 178055147
