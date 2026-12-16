@@ -20,7 +20,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
       - id: lgd
-        uses: LGD-Eval/lgd-gate@d75a8252fdef903bfec1785dc04fc5426ca9f2ab  # locked by actions.lock
+        uses: LGD-Eval/lgd-gate@67284984a10dd383981f2da157249d30b69b76cd  # locked by actions.lock
         continue-on-error: true
         with:
           path: .
