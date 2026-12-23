@@ -6,7 +6,7 @@ workflows:
     '.github/workflows/auto-eval.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
         - 'actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9'
-        - 'lgd-eval/lgd-gate@67284984a10dd383981f2da157249d30b69b76cd'
+        - 'lgd-eval/lgd-gate@4c72b2885f6814c1dfd3aa29cad6a009caa9beb2'
     '.github/workflows/lgd-ci.yml': []
     '.github/workflows/pr-review.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
@@ -62,9 +62,9 @@ dependencies:
         commit: 'sha1-107d1bed955603d0450c957e04541fd3660ec063'
         owner_id: 9919
         repo_id: 259445878
-    'lgd-eval/lgd-gate@67284984a10dd383981f2da157249d30b69b76cd':
+    'lgd-eval/lgd-gate@4c72b2885f6814c1dfd3aa29cad6a009caa9beb2':
         ref: 'main'
-        commit: 'sha1-67284984a10dd383981f2da157249d30b69b76cd'
+        commit: 'sha1-4c72b2885f6814c1dfd3aa29cad6a009caa9beb2'
         owner_id: 342496394
         repo_id: 1436123021
         uses:
